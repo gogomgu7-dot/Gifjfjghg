@@ -1856,9 +1856,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp project/app/build/outputs/apk/debug/app-debug.apk AIBrowser.apk
-          gh release create "apk-${{ github.run_number }}.${{ github.run_attempt }}" AIBrowser.apk \
+          cp project/app/build/outputs/apk/debug/app-debug.apk ai-browser.apk
+          gh release create "apk-${{ github.run_number }}.${{ github.run_attempt }}" ai-browser.apk \
             --title "AI Browser, сборка ${{ github.run_number }}" \
-            --notes "Скачай AIBrowser.apk и установи на телефон."
-defaults:
+            --notes "Скачай ai-browser.apk и установи на телефон."
     
